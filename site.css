@@ -2,7 +2,7 @@
 @font-face{font-family:Barlow;src:url(/fonts/barlow-latin-600.woff2) format('woff2');font-weight:600 900;font-display:swap}
 @font-face{font-family:Condensed;src:url(/fonts/barlow-condensed-latin-700.woff2) format('woff2');font-weight:700;font-display:swap}
 *{box-sizing:border-box}
-:root{--ink:#101915;--lime:#b1f021;--green:#83c000;--leaf:#466704;--paper:#f3f4ed;--line:#c5cdc2;--bar:82px;scroll-behavior:smooth;scroll-padding-top:var(--bar)}
+:root{--ink:#101915;--lime:#b1f021;--green:#83c000;--leaf:#466704;--paper:#f3f4ed;--line:#c5cdc2;--bar:88px;scroll-behavior:smooth;scroll-padding-top:var(--bar)}
 body{margin:0;color:var(--ink);font:18px/1.48 Barlow,Arial,sans-serif}
 img{width:100%;display:block;height:auto}
 a{color:inherit;text-decoration:none}
@@ -15,7 +15,8 @@ button{background:none;border:0}
 .bar,summary{justify-content:space-between}
 header{background:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #0001}
 header .bar{height:var(--bar)}
-.logo{width:clamp(188px,17vw,225px)}
+/* A frase fica abaixo do nome, à direita do pallet nas duas versões. */
+.logo{width:clamp(204px,19vw,254px);clip-path:polygon(0 0,100% 0,100% 68.7%,40.8% 68.7%,40.8% 100%,0 100%);transform:translateY(-2.5%)}
 nav{gap:clamp(18px,2.6vw,42px);font-size:17px;font-weight:600}
 nav a:last-child,.btn{justify-content:center;gap:22px;display:inline-flex;align-items:center;background:var(--lime);color:var(--ink);padding:15px 23px;font-weight:700;line-height:1.3;transition:background .2s}
 nav a:last-child{background:var(--ink);color:white;padding:12px 19px}
@@ -112,7 +113,7 @@ address{font-style:normal}
 .phones{justify-content:space-between;flex-wrap:wrap;gap:0 15px;font-weight:600}
 .phones a{padding:11px 0;white-space:nowrap}
 footer .bar{padding:20px 72px 20px 0;gap:12px;font-size:16px}
-footer .logo{width:min(38vw,210px);mix-blend-mode:lighten}
+footer .logo{width:min(45vw,236px);mix-blend-mode:lighten}
 .zap{position:fixed;right:22px;bottom:calc(20px + env(safe-area-inset-bottom));background:#087a43;color:white;display:grid;place-items:center;border:2px solid white;box-shadow:0 3px 12px #0003;border-radius:50%;width:60px;height:60px;z-index:4}
 .zap:hover{background:#065831}
 .landing header{color:var(--ink)}
@@ -135,12 +136,12 @@ footer .logo{width:min(38vw,210px);mix-blend-mode:lighten}
 .request .phones{margin:0;font-size:16px}
 .request noscript a{text-decoration:underline}
 @media(max-width:1020px){
-.wrap{width:91%}nav{gap:15px;font-size:16px}nav a:last-child{padding:12px;gap:10px}
+.wrap{width:91%}nav{gap:clamp(11px,1.35vw,14px);font-size:16px}nav a:last-child{padding:12px;gap:10px}
 .pair,.landing main{gap:4%}.copy{width:54%}.hero h1{font-size:5.4vw}
 }
 @media(max-width:860px){
 :root{--bar:65px}
-.logo{width:170px}.menu{display:block;min-height:46px;font-weight:600;padding-inline:5px}
+.logo{width:192px}.menu{display:block;min-height:46px;font-weight:600;padding-inline:5px}
 nav{display:none;position:absolute;top:100%;left:0;width:100%;max-height:calc(100dvh - var(--bar));overflow:auto;background:white;padding:8px 4.5% 18px;box-shadow:0 12px 18px #0002}
 .menu[aria-expanded=true]+nav{display:grid;gap:4px}
 nav a{display:flex;align-items:center;min-height:48px;border-top:1px solid var(--line);font-size:18px}
@@ -170,11 +171,12 @@ h2{font-size:clamp(36px,10vw,50px);margin-bottom:18px}
 .request{padding:20px 16px}.request .btn{font-size:16px;gap:7px}
 .request .phones,.phones{flex-direction:column;align-items:start}
 .phones a{padding:10px 0}
-footer .bar{font-size:14px;flex-wrap:wrap}
+footer .bar{font-size:14px;flex-wrap:wrap;gap:6px}
+footer .logo{width:clamp(168px,45vw,214px)}
 .return{font-size:15px}.hero .tag{font-size:10px;letter-spacing:.06em}
 .pager{gap:6px}.pager i{width:30px}.pager button:first-of-type{margin-left:0}
 .hero h1{font-size:9.65vw}.hero .wrap{min-height:480px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.copy>div.active{animation:none}}
 
-@media(max-width:360px){.logo{width:145px}.pager i{width:22px}.pager{gap:4px}.tag{letter-spacing:.04em}.pitch h1{font-size:11vw}.request .btn{font-size:15px}.request .btn svg{width:24px}}
+@media(max-width:360px){.logo{width:160px}.pager i{width:22px}.pager{gap:4px}.tag{letter-spacing:.04em}.pitch h1{font-size:11vw}.request .btn{font-size:15px}.request .btn svg{width:24px}}
