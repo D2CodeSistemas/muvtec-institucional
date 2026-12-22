@@ -16,8 +16,8 @@ document.addEventListener('keydown', event => {
 const copy = select('.copy');
 const slides = [
   ['pallets.jpg', copy.innerHTML],
-  ['conferencia.jpg', '<p class="tag">MuvConecta</p><h1>Do vale-pallet<br>digital ao saldo<br><em>confirmado.</em></h1><p class="lead">Motorista, doca e indústria acompanham a mesma movimentação, da entrega à retirada.</p><a class="btn" href="#tecnologia">Conheça o MuvConecta <span>↓</span></a>'],
-  ['operacao.jpg', '<p class="tag">Logística reversa</p><h1>Coletas planejadas<br>para cada<br><em>destino.</em></h1><p class="lead">Reúna volumes de diferentes lojas em uma rota e aproveite melhor cada viagem.</p><a class="btn" href="#piloto">Conheça o piloto <span>↓</span></a>']
+  ['conferencia.jpg', '<p class="tag">MuvConecta</p><h1>Nosso diferencial<br>é o vale-pallet<br><em>digital.</em></h1><p class="lead">O motorista registra, a doca confere, o responsável confirma e a indústria acompanha.</p><a class="btn" href="#tecnologia">Conheça o MuvConecta <span>↓</span></a>'],
+  ['operacao.jpg', '<p class="tag">Logística reversa</p><h1>Da expedição<br>ao retorno<br><em>dos pallets.</em></h1><p class="lead">Começamos com um piloto em uma rota ou em um grupo de destinos antes de ampliar o atendimento.</p><a class="btn" href="#piloto">Conheça o piloto <span>↓</span></a>']
 ];
 let current = 0;
 document.querySelectorAll('.pager button').forEach((button, index) => {
