@@ -131,6 +131,7 @@ footer .logo{width:min(38vw,210px);mix-blend-mode:lighten}
 .request p{font-size:16px;color:#354439}
 .request .btn{gap:12px;padding:13px 5px}
 .request h3{margin-top:22px}
+.phones .email{width:100%;border-bottom:1px solid #10191538;text-decoration:underline;text-underline-offset:4px}
 .request .phones{margin:0;font-size:16px}
 .request noscript a{text-decoration:underline}
 @media(max-width:1020px){
