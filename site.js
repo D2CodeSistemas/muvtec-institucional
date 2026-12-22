@@ -5,7 +5,19 @@ function toggleMenu(open) {
   menu.textContent = open ? 'Fechar ×' : 'Menu ☰';
 }
 menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true');
-select('nav').onclick = () => toggleMenu(false);
+const links = select('#links');
+function closeOutside(event) {
+  if (menu.getAttribute('aria-expanded') === 'true' &&
+      !menu.contains(event.target) && !links.contains(event.target)) {
+    toggleMenu(false);
+  }
+}
+links.addEventListener('click', event => {
+  if (event.target.closest('a')) toggleMenu(false);
+});
+document.addEventListener('click', closeOutside);
+document.addEventListener('focusin', closeOutside);
+matchMedia('(max-width: 860px)').addEventListener('change', () => toggleMenu(false));
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
     toggleMenu(false);
