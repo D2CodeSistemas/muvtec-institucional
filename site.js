@@ -13,15 +13,6 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const range = select('#retirada');
-function balance() {
-  const remaining = Number(range.max) - Number(range.value);
-  select('#qtd').textContent = range.value;
-  select('output').value = remaining + (remaining === 1 ? ' pallet' : ' pallets');
-}
-range.oninput = balance;
-balance();
-
 const copy = select('.copy');
 const slides = [
   ['pallets.jpg', copy.innerHTML],
