@@ -74,6 +74,7 @@ article h3{color:var(--leaf)}
 .comparison dd{color:var(--leaf)}
 .comparison span{display:block;color:#394941;font:400 17px/1.45 Barlow,sans-serif;margin-top:5px}
 #servicos .pair{align-items:start}
+#servicos h2{font-size:clamp(36px,3.75vw,56px)}
 #servicos img{clip-path:polygon(12% 0,100% 0,100% 100%,0 100%,0 13%)}
 details{border-top:1px solid var(--line)}
 details:last-child{border-bottom:1px solid var(--line)}
