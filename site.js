@@ -28,7 +28,7 @@ document.addEventListener('keydown', event => {
 const copy = select('.copy');
 const slides = [
   ['pallets.jpg', copy.innerHTML],
-  ['conferencia.jpg', '<p class="tag">MuvConecta</p><h1>Vale-pallet<br><em>digital.</em></h1><p class="lead">O motorista registra a entrega. A doca lê o QR Code e confirma a quantidade recebida.</p><a class="btn" href="#tecnologia">Conheça o MuvConecta <span>↓</span></a>'],
+  ['conferencia.jpg', '<p class="tag">MuvConecta</p><h1>Vale-pallet<br><em>digital.</em></h1><p class="lead">Conheça a proposta do MuvConecta para registrar entregas e confirmar quantidades na doca por QR Code.</p><a class="btn" href="#tecnologia">Conheça o MuvConecta <span>↓</span></a>'],
   ['operacao.jpg', '<p class="tag">Logística reversa</p><h1>Da expedição<br>ao retorno<br><em>dos pallets.</em></h1><p class="lead">Começamos com um piloto em uma rota ou em um grupo de destinos antes de ampliar o atendimento.</p><a class="btn" href="#piloto">Conheça o piloto <span>↓</span></a>']
 ];
 const hero = select('.hero');
