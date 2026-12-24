@@ -8,8 +8,8 @@
 <meta name="description" content="Conheça o MuvConecta, software da MuvTec para vale-pallet digital, controle de saldos por loja e rastreabilidade de entregas e coletas.">
 <meta property="og:image" content="https://muvtec.com.br/previa/muvconecta/painel.jpg">
 <link rel="stylesheet" href="../previa.css?v=25a">
-<link rel="stylesheet" href="../ajustes.css?v=27a">
-<script defer src="../contato.js"></script>
+<link rel="stylesheet" href="../ajustes.css?v=30a">
+<script defer src="../contato.js?v=30a"></script>
 <link rel="stylesheet" href="segmentos.css">
 <script defer src="segmentos.js"></script>
 </head>
@@ -20,18 +20,21 @@
 <a class="mc-brand" href="#inicio" aria-label="MuvConecta, início da página">
 <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor"><path d="M1 10 18 2l17 8-17 8zM1 15l17 8 17-8v5l-17 8-17-8zm0 9 17 8 17-8v4l-17 8-17-8z"/></svg>
 <span>Muv<b>Conecta</b></span></a>
-<div role="navigation" aria-label="Nesta página do MuvConecta" class="mc-links">
+<button class="menu" aria-expanded="false" aria-controls="links">Menu ☰</button>
+<div id="links" role="navigation" aria-label="Nesta página do MuvConecta" class="mc-links">
 <a href="#vale">Como funciona</a>
+<a href="#exemplo">Exemplo</a>
 <a href="#segmentos">Benefícios</a>
 <a href="#recursos">Recursos</a>
+<a href="#contato">Contato</a>
 </div>
-<a class="mc-back" href="../"><span aria-hidden="true">←</span> Voltar à MuvTec</a>
+<a class="mc-back" href="../#muvconecta"><span aria-hidden="true">←</span> Voltar à MuvTec</a>
 </div></header>
 <main class="product">
 <section class="dark"><div class="wrap cols productIntro">
 <div><p class="tag">Software de gestão de pallets</p><h1>MuvConecta</h1><p class="promise">Gestão completa na palma da sua mão.</p>
 <p>Vale-pallet digital, controle de saldos e rastreabilidade</p>
-<div class="presentation"><a href="#vale" class="btn">Veja como vai funcionar <span>↓</span></a><a class="btn schedule" href="../?assunto=muvconecta&amp;agendar=1#contato" data-topic="muvconecta">Agende uma apresentação <span aria-hidden="true">↗</span></a></div></div>
+<div class="presentation"><a href="#vale" class="btn">Veja como vai funcionar <span>↓</span></a><a class="btn schedule" href="#contato" data-topic="muvconecta">Agende uma apresentação <span aria-hidden="true">↓</span></a></div></div>
 <div><img src="../img/painel.webp" width="1402" height="1122" style="height:auto;aspect-ratio:1402/1122" fetchpriority="high" alt="Ilustração do MuvConecta no computador e no celular com 120 pallets entregues, 35 devolvidos e 85 a receber."><small style="display:block;text-align:center;color:#d3dfd7;font-size:15px;margin-top:10px">Imagem ilustrativa do produto em desenvolvimento. Dados fictícios.</small></div></div></section>
 <section class="wrap space" id="vale">
 <p class="tag">Vale-pallet digital</p>
@@ -39,6 +42,10 @@
 <p>O MuvConecta é o software que estamos desenvolvendo exclusivamente para a MuvTec. A ideia é que a indústria, o motorista e a loja possam acompanhar a mesma entrega, sem depender do vale de papel.</p>
 <div class="three"><article><h3>O motorista registra</h3>Ele informa no aplicativo quantos pallets entregou e quantos trouxe de volta.</article><article><h3>A loja confere</h3>Quem recebe abre o QR Code ou link no navegador, confere as quantidades e aponta diferenças. O responsável pode validar depois.</article><article><h3>Sua equipe acompanha</h3>O portal mostra o saldo por loja. Antes de autorizar a coleta, sua equipe confirma quantos pallets já estão disponíveis.</article></div>
 </section>
+<section class="soft" id="exemplo"><div class="wrap space cols"><div><p class="tag">Exemplo de uma entrega</p><h2>Quanto ainda precisa voltar?</h2>
+<p>O motorista entregou 120 pallets e a loja devolveu 35 na hora. Os outros 85 ficam registrados como saldo até a próxima retirada.</p>
+<p>Se só 20 estiverem disponíveis na próxima viagem, a coleta é parcial. Depois da confirmação, ficam 65 a receber.</p></div>
+<figure class="dark"><figcaption><div><b>120</b>Entregues</div>−<div><b>35</b>Devolvidos</div>=<div><b>85</b>A receber</div></figcaption></figure></div></section>
 <section id="segmentos" class="dark" aria-labelledby="segmentos-titulo">
 <div class="wrap">
 <h2 id="segmentos-titulo">Uma plataforma. Toda a cadeia conectada.</h2>
@@ -73,20 +80,30 @@
 </div>
 <div class="segment-end">
 <p>Independentemente da sua posição na cadeia logística, o MuvConecta conecta informações, simplifica processos e promove transparência de ponta a ponta.</p>
-<a class="btn schedule" href="../?assunto=muvconecta&amp;agendar=1#contato" data-topic="muvconecta">Agende uma apresentação <span aria-hidden="true">↗</span></a>
+<a class="btn schedule" href="#contato" data-topic="muvconecta">Agende uma apresentação <span aria-hidden="true">↓</span></a>
 </div></div></section>
-<section class="soft"><div class="wrap space cols"><div><p class="tag">Exemplo de uma entrega</p><h2>Quanto ainda precisa voltar?</h2>
-<p>O motorista entregou 120 pallets e a loja devolveu 35 na hora. Os outros 85 ficam registrados como saldo até a próxima retirada.</p>
-<p>Se só 20 estiverem disponíveis na próxima viagem, a coleta é parcial. Depois da confirmação, ficam 65 a receber.</p></div>
-<figure class="dark"><figcaption><div><b>120</b>Entregues</div>−<div><b>35</b>Devolvidos</div>=<div><b>85</b>A receber</div></figcaption></figure></div></section>
-<section class="dark" id="recursos"><div class="wrap space">
+
+<section id="recursos"><div class="wrap space">
 <h2>Recursos previstos</h2>
 <div class="three">
 <article><h3>Autorização de retirada</h3>A indústria consulta os saldos por loja, proprietário e tipo de pallet e autoriza a retirada pelo portal.</article>
 <article><h3>Compensação automática de saldos</h3>Quando a devolução supera a quantidade entregue, o sistema usa o excedente para abater saldos de entregas anteriores.</article>
 <article><h3>Confirmação por exceção</h3>O responsável pode conferir as divergências depois, sem interromper o trabalho na doca.</article>
 </div></div></section>
-<section class="wrap space"><h2>Como você controla seus pallets hoje?</h2><a class="btn" href="../?assunto=muvconecta#contato" data-topic="muvconecta">Fale com nossa equipe <span>↗</span></a></section></main>
-<footer id="sede" class="dark"><div class="wrap"><div class="foot"><a href="#inicio"><img src="../img/rodape.webp" width="600" height="200" loading="lazy" class="logo" alt="MuvTec"></a><div><b>Sede administrativa</b><br>Edifício Maxime Office Tower<br>Av. 9 de Julho, 3575, Anhangabaú<br>Jundiaí – SP · CEP 13208-056<br><a class="text" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+Maxime+Office+Tower+Av+9+de+Julho+3575+Jundiai+SP" target="_blank" rel="noopener">Ver no mapa ↗</a></div><div><b>Atendimento</b><br><a href="tel:+5511997468782">+55 11 99746-8782</a><br><a href="tel:+5511994788279">+55 11 99478-8279</a></div></div><div class="bottom"><a href="#inicio">Voltar ao topo ↑</a><a href="../privacidade/">Política de privacidade</a></div></div></footer>
+<section id="contato"><div class="wrap space cols">
+<div><p class="tag">Contato</p><h2>Agende uma apresentação do MuvConecta</h2>
+<p>Preencha seus dados e envie a mensagem pelo WhatsApp. A equipe da MuvTec combina o melhor horário com você.</p></div>
+<form id="pedido" data-agendar="muvconecta">
+<p id="request-hint" role="status" hidden>Solicitação de apresentação do MuvConecta</p>
+<label>Como podemos te chamar?<input id="nome" required autocomplete="name" maxlength="70" pattern=".*\S.*"></label>
+<label>Qual é a sua empresa?<input id="empresa" required autocomplete="organization" maxlength="100" pattern=".*\S.*"></label>
+<select id="assunto" hidden><option data-topic="muvconecta" value="MuvConecta">MuvConecta</option></select>
+<label>Quer contar um pouco mais? <small>(opcional)</small><textarea id="rota" maxlength="400" rows="3" placeholder="Ex. Quero entender como acompanhar o saldo de cada loja."></textarea></label>
+<p>Confira a mensagem no WhatsApp e toque em Enviar para falar com nossa equipe. <a class="privacy" href="../privacidade/" target="_blank" rel="noopener">Política de privacidade</a></p>
+<button type="submit" class="btn" disabled><svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16 2a14 14 0 1 1-6.9 26.2L1.5 30.5l2.2-7.7A14 14 0 0 1 16 2Zm0 2.6a11.4 11.4 0 0 0-9.6 17.6l-1.3 4.6 4.5-1.3A11.4 11.4 0 1 0 16 4.6Z"/><path d="M11 9c-.7 0-2.1 1.6-2.1 3.5 0 3.5 5 9.4 10.5 10.4 2 .4 4.1-1.1 4.1-3.3 0-.5-3.6-2.1-4-2.1-.5 0-1.6 2-2.1 2-1.3-.3-4.1-2.5-5-4.5-.1-.4 1.5-1.6 1.5-2.1 0-.6-1.3-3.9-1.9-3.9Z"/></svg> Continuar no WhatsApp</button>
+<noscript><a href="https://wa.me/5511997468782">Abrir WhatsApp diretamente</a></noscript>
+</form>
+</div></section></main>
+<footer id="sede" class="dark"><div class="wrap"><div class="foot"><a href="../#muvconecta"><img src="../img/rodape.webp" width="600" height="200" loading="lazy" class="logo" alt="MuvTec"></a><div><b>Sede administrativa</b><br>Edifício Maxime Office Tower<br>Av. 9 de Julho, 3575, Anhangabaú<br>Jundiaí – SP · CEP 13208-056<br><a class="text" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+Maxime+Office+Tower+Av+9+de+Julho+3575+Jundiai+SP" target="_blank" rel="noopener">Ver no mapa ↗</a></div><div><b>Atendimento</b><br><a href="tel:+5511997468782">+55 11 99746-8782</a><br><a href="tel:+5511994788279">+55 11 99478-8279</a></div></div><div class="bottom"><a href="../#muvconecta">← Voltar ao site da MuvTec</a><a href="#inicio">Voltar ao topo ↑</a><a href="../privacidade/">Política de privacidade</a></div></div></footer>
 <a class="zap" aria-label="Conversar com a MuvTec pelo WhatsApp" title="Conversar pelo WhatsApp" href="https://wa.me/5511997468782" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16 2a14 14 0 1 1-6.9 26.2L1.5 30.5l2.2-7.7A14 14 0 0 1 16 2Zm0 2.6a11.4 11.4 0 0 0-9.6 17.6l-1.3 4.6 4.5-1.3A11.4 11.4 0 1 0 16 4.6Z"/><path d="M11 9c-.7 0-2.1 1.6-2.1 3.5 0 3.5 5 9.4 10.5 10.4 2 .4 4.1-1.1 4.1-3.3 0-.5-3.6-2.1-4-2.1-.5 0-1.6 2-2.1 2-1.3-.3-4.1-2.5-5-4.5-.1-.4 1.5-1.6 1.5-2.1 0-.6-1.3-3.9-1.9-3.9Z"/></svg></a>
-<script src="navegacao.js"></script></body></html>
+<script src="../menu.js?v=30a"></script></body></html>

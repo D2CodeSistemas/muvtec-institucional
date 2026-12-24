@@ -17,7 +17,8 @@
   }
   const url = new URL(location.href);
   if (form) {
-    choose(url.searchParams.get('assunto'),url.searchParams.has('agendar'));
+    if (form.dataset.agendar) choose(form.dataset.agendar, true);
+    else choose(url.searchParams.get('assunto'),url.searchParams.has('agendar'));
     if(url.searchParams.has('assunto')) history.replaceState(null,'',url.pathname+url.hash);
     subject.addEventListener('change', () => {
       scheduling = false;

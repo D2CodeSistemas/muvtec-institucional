@@ -5,7 +5,7 @@ function show(open) {
   menu.textContent = open ? 'Fechar ×' : 'Menu ☰';
 }
 menu.onclick = () => show(menu.getAttribute('aria-expanded') !== 'true');
-matchMedia('(max-width:960px)').onchange = () => show(false);
+matchMedia('(max-width:1150px)').onchange = () => show(false);
 document.addEventListener('focusin', e => {
   if (!nav.contains(e.target) && e.target !== menu) show(false);
 });
@@ -21,7 +21,7 @@ document.addEventListener('keydown', e => {
 const links = [...nav.querySelectorAll('a')];
 const sections = links.map(link => document.querySelector(link.hash));
 function highlight() {
-  const line = document.querySelector('header').offsetHeight + 32;
+  const line = document.querySelector('header').offsetHeight + Math.min(150, innerHeight * .2);
   let active;
   sections.forEach((section, i) => {
     if (section.getBoundingClientRect().top <= line) active = links[i];
