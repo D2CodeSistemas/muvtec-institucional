@@ -75,5 +75,8 @@ html:has(.mc-header){scroll-padding-top:112px}
 .mc-summary .btn:hover{background:white}
 @media(min-width:961px){.drop{max-height:calc(100dvh - 105px);overflow:auto}}
 .section-link{padding:10px 0}
-div.service:not(:has(.more:is(:hover,:focus-visible))) .more span{background:var(--lime);color:var(--ink)}
 @media(max-width:760px){.mc-summary{grid-template-columns:1fr}.mc-summary .btn{font-size:16px;gap:12px;padding-inline:18px}}
+#links .section-link[aria-current]{text-decoration:underline;text-decoration-color:#84b400;text-decoration-thickness:3px;text-underline-offset:7px}
+.mc-summary .presentation .schedule{border:0;padding:10px 0;text-decoration:underline;text-underline-offset:5px}
+.mc-summary .presentation .schedule:hover{color:white}
+@media(max-width:960px){#links .section-link{width:100%}#links .btn{margin-top:10px}}
