@@ -8,16 +8,16 @@
 <meta name="description" content="Gestão de pallets com logística reversa, inspeção e reforma de pallets, compra e venda e o MuvConecta para controle de saldos e rastreabilidade.">
 <meta property="og:image" content="https://muvtec.com.br/previa/conversa.jpg">
 <link rel="stylesheet" href="previa.css?v=25a">
-<link rel="stylesheet" href="ajustes.css?v=27b">
+<link rel="stylesheet" href="ajustes.css?v=28a">
 <script defer src="contato.js"></script>
 </head>
 <body id="inicio">
 <header><div class="wrap bar">
 <a href="#inicio"><img class="logo" src="img/marca.webp" width="600" height="200" alt="MuvTec"></a>
 <button class="menu" aria-expanded="false" aria-controls="links">Menu ☰</button>
-<nav id="links" aria-label="Principal"><div class="group"><button class="toggle" aria-controls="sub0" aria-expanded="false">Soluções</button><div class="drop" id="sub0" hidden><a href="#solucoes">Todas as soluções</a><button data-service="0" aria-haspopup="dialog">Logística reversa</button><a href="muvconecta/">MuvConecta <span aria-hidden="true">↗</span></a><button data-service="2" aria-haspopup="dialog">Inspeção e reforma</button><button data-service="3" aria-haspopup="dialog">Compra e venda</button></div></div>
+<nav id="links" aria-label="Principal"><a class="section-link" href="#solucoes">Soluções</a>
 <a class="product-link" href="muvconecta/">MuvConecta <span aria-hidden="true">↗</span></a>
-<div class="group"><button class="toggle" aria-controls="sub2" aria-expanded="false">Quem somos</button><div class="drop" id="sub2" hidden><a href="#quem">Por trás da MuvTec</a><a href="#sustentabilidade">Sustentabilidade</a><a href="#atuacao">Áreas de atuação</a><a href="#piloto">Primeiros passos</a></div></div>
+<a class="section-link" href="#quem">Quem somos</a>
 <div class="group"><button class="toggle btn" aria-controls="sub3" aria-expanded="false">Fale com nossa equipe</button><div class="drop" id="sub3" hidden><a href="#contato">Formulário de contato</a><a href="#contato" class="schedule" data-topic="muvconecta">Agende uma apresentação</a><a href="https://wa.me/5511997468782" target="_blank" rel="noopener">WhatsApp ↗</a><a href="mailto:contato@muvtec.com.br">E-mail ↗</a><a href="#sede">Telefones e endereço</a></div></div></nav>
 </div></header>
 <main>
@@ -31,37 +31,32 @@
 </section>
 <section id="solucoes" class="wrap space">
 <h2>Nossas soluções</h2>
-<div class="services"><button class="service" data-service="0" aria-haspopup="dialog">
+<div class="services"><div class="service" id="logistica">
 <img src="/operacao.jpg" alt="Empilhadeira transportando pallets no pátio" loading="lazy"><strong>Logística reversa</strong>
-<span class="question">Seus pallets estão parados no destino?</span><span>Planejamento de coletas, transporte integrado e recuperação de ativos.</span>
-<span class="more">Saiba mais <span aria-hidden="true">+</span></span></button>
-<a class="service software" href="muvconecta/">
-<img src="img/painel.webp" alt="Ilustração do MuvConecta no computador e no celular" loading="lazy"><strong>MuvConecta</strong>
-<span class="question">Você conhece o saldo dos seus pallets?</span><span>Software em desenvolvimento para controle de saldos, vale-pallet digital e rastreabilidade.</span>
+<span class="question">Seus pallets estão parados no destino?</span><span>Organizamos a retirada e o frete conforme a disponibilidade de cada loja. Podemos reunir várias coletas em uma viagem.</span>
+<a class="more" data-topic="logistica" href="#contato">Falar sobre coletas <span aria-hidden="true">↓</span></a></div>
+<a class="service" href="muvconecta/">
+<img src="/conferencia.jpg" alt="Motorista com o QR Code no celular" loading="lazy"><strong>MuvConecta</strong>
+<span class="question">Você conhece o saldo dos seus pallets?</span><span>Vale-pallet digital, controle de saldos e rastreabilidade.</span>
 <span class="more">Ver página do software <span aria-hidden="true">↗</span></span></a>
-<button class="service" data-service="2" aria-haspopup="dialog">
+<div class="service" id="reforma">
 <img src="/triagem.jpg" alt="Inspeção das tábuas de um pallet" loading="lazy"><strong>Inspeção e reforma</strong>
-<span class="question">Pallets danificados aumentam seus custos?</span><span>Recuperação de ativos com critérios de qualidade e possibilidade de reforma in-house.</span>
-<span class="more">Saiba mais <span aria-hidden="true">+</span></span></button>
-<button class="service" data-service="3" aria-haspopup="dialog">
+<span class="question">Pallets danificados aumentam seus custos?</span><span>Separamos os pallets que precisam de reparo. Após avaliação técnica, a reforma pode ser feita na sua empresa (in-house).</span>
+<a class="more" data-topic="reforma" href="#contato">Falar sobre reforma <span aria-hidden="true">↓</span></a></div>
+<div class="service" id="compra">
 <img src="/pallets.jpg" alt="Pallets de madeira empilhados" loading="lazy"><strong>Compra e venda</strong>
-<span class="question">Precisa recompor ou ajustar seu estoque?</span><span>Fornecimento e aquisição de pallets novos e usados.</span>
-<span class="more">Saiba mais <span aria-hidden="true">+</span></span></button></div>
-<dialog id="info0" aria-labelledby="title0">
-<form method="dialog" class="dismiss"><button aria-label="Fechar" autofocus>×</button></form>
-<img src="/operacao.jpg" alt="Empilhadeira transportando pallets no pátio" loading="lazy"><div class="inside"><h2 id="title0">Logística reversa</h2><h3>Seus pallets estão parados no destino?</h3>
-<p>Confirmamos com cada loja quantos pallets estão disponíveis e combinamos a retirada. Quando o volume de uma única loja é pequeno, podemos reunir várias coletas na mesma viagem.</p><p>O frete faz parte da logística reversa. Planejamos a rota considerando os volumes, os destinos e os horários de cada unidade.</p><a class="btn" data-topic="logistica" href="#contato">Fale com nossa equipe <span>↓</span></a></div></dialog>
-
-<dialog id="info2" aria-labelledby="title2">
-<form method="dialog" class="dismiss"><button aria-label="Fechar" autofocus>×</button></form>
-<img src="/triagem.jpg" alt="Inspeção das tábuas de um pallet" loading="lazy"><div class="inside"><h2 id="title2">Inspeção e reforma</h2><h3>Pallets danificados aumentam seus custos?</h3>
-<p>Definimos com sua equipe os critérios de qualidade e separamos os pallets que podem voltar ao uso daqueles que precisam de reparo.</p><p>Após uma avaliação técnica, a reforma pode acontecer dentro da sua empresa.</p><a class="btn" data-topic="reforma" href="#contato">Fale com nossa equipe <span>↓</span></a></div></dialog>
-<dialog id="info3" aria-labelledby="title3">
-<form method="dialog" class="dismiss"><button aria-label="Fechar" autofocus>×</button></form>
-<img src="/pallets.jpg" alt="Pallets de madeira empilhados" loading="lazy"><div class="inside"><h2 id="title3">Compra e venda</h2><h3>Precisa recompor ou ajustar seu estoque?</h3>
-<p>Se faltam pallets para a expedição, avaliamos o modelo e a quantidade que você precisa para recompor o estoque. Se há pallets sobrando, podemos avaliar a compra.</p><p>Para começar, conte qual é o tipo de pallet, a quantidade, o estado de conservação e onde fica a sua operação.</p><a class="btn" data-topic="compra" href="#contato">Fale com nossa equipe <span>↓</span></a></div></dialog>
-<p class="note">Você pode contratar um serviço só ou combinar as soluções que fazem sentido para sua operação.</p>
+<span class="question">Precisa recompor ou ajustar seu estoque?</span><span>Compramos e vendemos pallets novos e usados, conforme o modelo, a quantidade e o estado de conservação.</span>
+<a class="more" data-topic="compra" href="#contato">Falar sobre estoque <span aria-hidden="true">↓</span></a></div></div>
+<p class="note">Você pode contratar um serviço só, inclusive o MuvConecta, ou combinar as soluções que fazem sentido para sua operação.</p>
 </section>
+<section class="dark" id="muvconecta">
+<div class="wrap mc-summary">
+<div><p class="tag">Software de gestão de pallets</p>
+<h2>MuvConecta</h2>
+<p>Quantos pallets ficaram em cada loja? Quais já voltaram? Estamos desenvolvendo o MuvConecta para reunir entregas, devoluções e saldos por destino em um só lugar.</p>
+<a class="btn" href="muvconecta/">Conheça o MuvConecta <span aria-hidden="true">↗</span></a></div>
+<a href="muvconecta/" aria-label="Abrir a página do MuvConecta"><img src="img/painel.webp" width="1402" height="1122" alt="Ilustração do painel do MuvConecta no computador e no celular" loading="lazy"><small>Imagem ilustrativa do software em desenvolvimento.</small></a>
+</div></section>
 <section id="sustentabilidade" class="wrap space cols cycle"><div><p class="tag">Sustentabilidade</p><h2>Um pallet pode ter muitas histórias.</h2><p>Uma tábua quebrada precisa ser o fim de um pallet inteiro? Quando a estrutura permite uma reforma segura, o mesmo pallet pode voltar a transportar produtos.</p><p>É uma forma de aproveitar a madeira que já existe e reduzir a necessidade de comprar pallets novos.</p></div>
 <img src="/triagem.jpg" alt="Profissional verificando as tábuas de um pallet" loading="lazy"></section>
 <section id="quem" class="soft"><div class="wrap space cols"><div><p class="tag">Quem somos</p><h2>Por trás da MuvTec</h2><p>Somos apaixonadas pelo que fazemos e acreditamos que grandes negócios são construídos por pessoas e para pessoas.</p>
@@ -69,7 +64,7 @@
 <p>Colocamos nossos clientes e colaboradores no centro das nossas decisões, construindo relações de confiança e gerando economia, eficiência e valor sustentável para toda a cadeia, da indústria ao varejo.</p>
 <div class="founders"><div class="portraits" aria-hidden="true"><span>LR</span><span>PR</span></div>
 <p class="signature">Lara Roveri e Paula Rocha<small>Fundadoras da MuvTec</small></p></div></div>
-<div><details open><summary>Missão</summary><p>Apresentar soluções que ajudem toda a cadeia logística a reconhecer e gerir o pallet como um ativo, com tecnologia para aumentar a eficiência operacional, transparência de ponta a ponta e excelência no atendimento.</p></details>
+<div id="principios"><details open><summary>Missão</summary><p>Apresentar soluções que ajudem toda a cadeia logística a reconhecer e gerir o pallet como um ativo, com tecnologia para aumentar a eficiência operacional, transparência de ponta a ponta e excelência no atendimento.</p></details>
 <details><summary>Visão</summary><p>Ser referência nacional em logística de pallets, com inovação e transparência.</p></details>
 <details><summary>Valores</summary><ul><li>Queremos que os nossos clientes sejam fãs da MuvTec.</li><li>Construímos equipes fortes e diversas.</li><li>Buscamos eficiência inteligente.</li><li>Entregamos valor para toda a cadeia.</li><li>Ética, transparência e sustentabilidade como base.</li></ul></details></div></div></section>
 <section class="dark" id="atuacao"><div class="wrap cols space">
@@ -102,4 +97,4 @@
 </div></section></main>
 <footer id="sede" class="dark"><div class="wrap"><div class="foot"><a href="#inicio"><img src="img/rodape.webp" width="600" height="200" loading="lazy" class="logo" alt="MuvTec"></a><div><b>Sede administrativa</b><br>Edifício Maxime Office Tower<br>Av. 9 de Julho, 3575, Anhangabaú<br>Jundiaí – SP · CEP 13208-056<br><a class="text" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+Maxime+Office+Tower+Av+9+de+Julho+3575+Jundiai+SP" target="_blank" rel="noopener">Ver no mapa ↗</a></div><div><b>Atendimento</b><br><a href="tel:+5511997468782">+55 11 99746-8782</a><br><a href="tel:+5511994788279">+55 11 99478-8279</a></div></div><div class="bottom"><a href="#inicio">Voltar ao topo ↑</a><a href="privacidade/">Política de privacidade</a></div></div></footer>
 <a class="zap" aria-label="Conversar com a MuvTec pelo WhatsApp" title="Conversar pelo WhatsApp" href="https://wa.me/5511997468782" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16 2a14 14 0 1 1-6.9 26.2L1.5 30.5l2.2-7.7A14 14 0 0 1 16 2Zm0 2.6a11.4 11.4 0 0 0-9.6 17.6l-1.3 4.6 4.5-1.3A11.4 11.4 0 1 0 16 4.6Z"/><path d="M11 9c-.7 0-2.1 1.6-2.1 3.5 0 3.5 5 9.4 10.5 10.4 2 .4 4.1-1.1 4.1-3.3 0-.5-3.6-2.1-4-2.1-.5 0-1.6 2-2.1 2-1.3-.3-4.1-2.5-5-4.5-.1-.4 1.5-1.6 1.5-2.1 0-.6-1.3-3.9-1.9-3.9Z"/></svg></a>
-<script src="menu.js?v=26a"></script></body></html>
+<script src="menu.js?v=28a"></script></body></html>

@@ -33,37 +33,11 @@ document.addEventListener('focusin', e => {
   else if (e.target.matches('.toggle') && e.target.getAttribute('aria-expanded') === 'false') expand(null);
 });
 document.addEventListener('click', e => {
-  const service = e.target.closest('[data-service]');
-  if (service) {
-    const dialog = document.getElementById('info'+service.dataset.service);
-    const back = service.closest('nav') ? (mobile.matches ? menu : service.closest('.group').querySelector('.toggle')) : service;
-    show(false);
-    dialog.onclose = () => back.focus({preventScroll:true});
-    dialog.showModal();
-    dialog.scrollTop = 0;
-  } else if (e.target.closest('a') || !e.target.closest('header')) show(false);
+  if (e.target.closest('a') || !e.target.closest('header')) show(false);
 });
 document.addEventListener('keydown', e => {
-  if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
+  if (e.key !== 'Escape') return;
   const current = nav.querySelector('[aria-expanded=true]');
   if (current) {expand(null);current.focus()}
   else if (menu.getAttribute('aria-expanded') === 'true') {show(false);menu.focus()}
 });
-document.querySelectorAll('dialog').forEach(dialog => {
-  dialog.onclick = e => {
-    if (e.target === dialog) dialog.close();
-    if (e.target.closest('a')) {
-      dialog.onclose = null;
-      dialog.close();
-    }
-  };
-});
-
-const serviceUrl = new URL(location.href);
-const requested = serviceUrl.searchParams.get('servico');
-const card = [...document.querySelectorAll('.service[data-service]')].find(item =>
-  requested && document.querySelector('#info'+item.dataset.service+' [data-topic]')?.dataset.topic === requested);
-if (card) {
-  history.replaceState(null, '', location.pathname + '#solucoes');
-  card.click();
-}
