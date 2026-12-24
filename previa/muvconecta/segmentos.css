@@ -1,0 +1,44 @@
+#segmentos{padding-block:clamp(48px,5vw,82px)}
+#segmentos h2{font-size:clamp(35px,3.7vw,58px);margin-bottom:.72em}
+#segmentos [role=tablist]{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px}
+#segmentos [role=tab]{padding:16px 10px;display:flex;align-items:center;justify-content:center;gap:12px;border-radius:14px;font-size:clamp(17px,1.45vw,22px);line-height:1.2;font-weight:600;background:#233b30;transition:background .2s,color .2s}
+#segmentos [role=tab]:hover{background:#375641}
+#segmentos [aria-selected=true],#segmentos [aria-selected=true]:hover,#segmentos .schedule{color:var(--ink);background:var(--lime)}
+#segmentos :focus-visible{outline:3px solid white;outline-offset:3px}
+#segmentos svg{flex:none}
+#segmentos .panels{display:grid;margin-block:clamp(24px,3vw,50px)}
+#segmentos [role=tabpanel]{grid-area:1/1;display:grid;grid-template-columns: .92fr 1.08fr;gap:5vw;align-items:center;min-width:0;transition:opacity .25s,visibility .25s}
+#segmentos [inert]{opacity:0;visibility:hidden;pointer-events:none}
+#segmentos img{height:100%;min-height:0;border-radius:18px;position:absolute;inset:0;width:44%}
+#segmentos [role=tabpanel]{position:relative}
+#segmentos [role=tabpanel]>div{grid-column:2}
+#segmentos .tag{color:var(--lime);margin-bottom:14px}
+#segmentos h3{color:white;font-size:clamp(28px,2.6vw,43px)}
+#segmentos p:not(.tag){font-size:clamp(17px,1.35vw,21px);color:#dce7df}
+#segmentos ul{list-style:none;margin:0;padding:0;font-size:clamp(16px,1.25vw,20px)}
+#segmentos li{display:flex;align-items:baseline;gap:14px;margin-top:9px}
+#segmentos li:before{content:'';display:block;width:6px;height:12px;border:solid var(--lime);border-width:0 2px 2px 0;transform:rotate(45deg);flex:none;margin-left:4px}
+.segment-end{display:flex;align-items:center;justify-content:space-between;gap:30px;border-top:1px solid #496154;padding-top:26px}
+.segment-end p{margin:0;max-width:46em}
+#segmentos .schedule{flex:none}
+#segmentos .schedule span{color:inherit}
+#segmentos .schedule:hover{background:white}
+@media(max-width:900px){
+#segmentos [role=tab]{flex-direction:column;font-size:16px;gap:7px;padding:12px 4px}
+#segmentos [role=tablist]{grid-template-columns:1fr 1.3fr 1.1fr}
+.segment-end{flex-direction:column;align-items:start;gap:20px}
+}
+@media(max-width:760px){
+#segmentos [role=tabpanel]{display:flex;flex-direction:column;gap:22px;align-items:stretch}
+#segmentos img{position:static;width:100%;height:clamp(130px,41vw,255px);object-position:50% 35%}
+#segmentos [role=tablist]{gap:5px;margin-inline:-2vw;grid-template-columns:.8fr 1.18fr 1.1fr}
+#segmentos [role=tab]{font-size:clamp(13px,3.55vw,16px);border-radius:10px}
+#segmentos .schedule{font-size:16px;gap:12px;padding-inline:16px}
+}
+@media(max-width:365px){
+#segmentos [role=tablist]{grid-template-columns:1fr;margin:0}
+#segmentos [role=tab]{flex-direction:row;justify-content:start;padding:9px 12px;font-size:15px}
+#segmentos svg{width:24px;height:24px}
+}
+@media(prefers-reduced-motion:reduce){#segmentos [role=tab],#segmentos [role=tabpanel]{transition:none}}
+#segmentos #painel-varejo img{object-position:50% 12%}
