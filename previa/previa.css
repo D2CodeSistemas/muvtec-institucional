@@ -173,3 +173,9 @@ dialog img{height:clamp(110px,24vh,220px)}
 #atuacao ol{list-style:none;counter-reset:setor;padding:0;margin:0}
 #atuacao li{display:flex;align-items:baseline;gap:24px;counter-increment:setor;padding-block:20px;border-top:1px solid #536059;font-weight:600;font-size:1.21em;line-height:1.25}
 #atuacao li:before{content:counter(setor,decimal-leading-zero);color:var(--lime);font-size:1.15em;font-variant-numeric:tabular-nums}
+
+.spotlight-actions{display:grid;gap:12px;flex:none;width:min(100%,304px)}
+.spotlight-actions .btn{justify-content:space-between;gap:8px;padding-inline:21px}
+.spotlight-actions .schedule{color:var(--lime);background:transparent;border:1px solid var(--lime)}
+.spotlight-actions .schedule:is(:hover,:focus-visible){background:white;color:var(--ink);border-color:white}
+@media(max-width:400px){.spotlight-actions .btn{font-size:16px;padding-inline:14px}}
