@@ -49,11 +49,10 @@ document.addEventListener('keydown', e => {
   if (current) {expand(null);current.focus()}
   else if (menu.getAttribute('aria-expanded') === 'true') {show(false);menu.focus()}
 });
-document.querySelectorAll('dialog').forEach((dialog,i) => {
+document.querySelectorAll('dialog').forEach(dialog => {
   dialog.onclick = e => {
     if (e.target === dialog) dialog.close();
     if (e.target.closest('a')) {
-      if (i !== 1) document.querySelector('#assunto').selectedIndex = i+1;
       dialog.onclose = null;
       dialog.close();
     }

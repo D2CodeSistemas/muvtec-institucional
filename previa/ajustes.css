@@ -1,0 +1,30 @@
+.logo{height:auto}
+.founders,.portraits,.bottom,.presentation{display:flex;align-items:center;gap:16px}
+.founders{margin-top:28px}
+.founders .signature{margin:0}
+.portraits{gap:0;flex:none}
+.portraits span,.portraits img{display:grid;place-items:center;width:clamp(52px,5vw,78px);aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--lime);font-weight:600}
+.portraits :nth-child(2){margin-left:-8px;background:var(--lime);color:var(--ink);border:2px solid #f0f4ea}
+#quem .cols{align-items:start}
+#quem details[open] summary{color:var(--leaf)}
+#quem li{margin-bottom:8px}
+.markets{list-style:none;margin:0;padding:0}
+#atuacao .markets li:before{display:none}
+#atuacao .markets li{align-items:center}
+.markets svg{color:var(--lime);flex:none}
+.presentation{flex-wrap:wrap;gap:12px}
+.presentation .btn{padding:14px 18px;font-size:17px;gap:12px}
+.presentation .schedule{border:1px solid var(--lime);background:transparent;color:var(--lime)}
+.presentation .schedule:hover{color:var(--ink)}
+#segmentos h2{margin-bottom:12px}
+#segmentos [role=tablist]{margin-top:26px}
+#segmentos li:first-child{color:var(--lime);font-weight:600}
+.bottom{flex-wrap:wrap;gap:12px 32px}
+.privacy{text-decoration:underline;text-underline-offset:3px}
+#request-hint{color:var(--leaf);font-weight:600}
+.notice{width:min(88%,800px);margin:60px auto}
+.notice h1{font-size:clamp(38px,6vw,68px)}
+.notice h2{font-size:28px;margin-top:32px}
+.notice a{text-decoration:underline}
+@media(min-width:961px) and (max-width:1110px){nav{gap:14px;font-size:16px}nav .btn{padding-inline:12px;font-size:16px}.logo{width:180px}}
+@media(max-width:600px){.presentation .btn{width:100%;justify-content:space-between}.founders{flex-wrap:wrap}}
