@@ -63,3 +63,4 @@ html:has(.mc-header){scroll-padding-top:112px}
 .mc-back{padding:8px 10px;font-size:14px}
 .mc-back span{font-size:18px}
 }
+.service.software img{object-fit:contain;background:var(--ink)}
