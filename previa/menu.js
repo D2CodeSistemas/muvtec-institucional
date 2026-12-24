@@ -58,10 +58,12 @@ document.querySelectorAll('dialog').forEach(dialog => {
     }
   };
 });
-const productLink = nav.querySelector('a.toggle');
-productLink.addEventListener('click', event => {
-  if (mobile.matches || !matchMedia('(hover:hover)').matches) {
-    event.preventDefault();
-    event.stopPropagation();
-  }
-});
+
+const serviceUrl = new URL(location.href);
+const requested = serviceUrl.searchParams.get('servico');
+const card = [...document.querySelectorAll('.service[data-service]')].find(item =>
+  requested && document.querySelector('#info'+item.dataset.service+' [data-topic]')?.dataset.topic === requested);
+if (card) {
+  history.replaceState(null, '', location.pathname + '#solucoes');
+  card.click();
+}
