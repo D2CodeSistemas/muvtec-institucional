@@ -112,3 +112,27 @@ html:has(.mc-header){scroll-padding-top:70px}
 .mc-brand{font-size:clamp(17px,5vw,23px)}
 .mc-back{font-size:clamp(13px,3.6vw,15px);padding:9px 8px;gap:3px}
 }
+
+.skip{position:fixed;top:-150px;left:12px;z-index:50;padding:12px;background:white}
+.skip:focus{top:8px}
+:focus-visible{outline:3px solid #1266a1;outline-offset:3px;box-shadow:0 0 0 3px white}
+.commercial{text-align:center;margin-top:20px}
+.mc-summary p.learn{margin:0 0 24px}
+.learn a{color:var(--lime);text-decoration:underline;text-underline-offset:5px}
+#digital{border-bottom:1px solid #ccd6ca}
+#digital h2{max-width:23ch}
+#digital p{max-width:72ch}
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:32px 0 42px}
+.compare article{background:#f1f5ed;padding:clamp(18px,2.5vw,40px);border-radius:20px}
+.compare article+article{background:var(--ink);color:white}
+.compare article+article h3,.compare article+article li::marker{color:var(--lime)}
+.compare svg{width:100%;height:114px;margin-bottom:10px}
+.compare ul{margin:0;padding-left:1.15em}
+.compare li{margin:.35em 0}
+#pedido [hidden]{display:none}
+#pedido #ddd{display:block;margin-top:-10px;font-size:15px}
+.email-choice{display:block;margin:12px auto 0;text-decoration:underline;text-underline-offset:4px;padding:8px}
+.fundadora{display:flex;gap:20px;align-items:center}
+.fundadora img{width:28%;height:auto;aspect-ratio:1;border-radius:50%}
+@media(max-width:760px){.compare{grid-template-columns:1fr;gap:16px}.compare svg{height:86px}}
+@media(min-width:1151px) and (max-width:1330px){.mc-links{font-size:15px;gap:14px}.mc-brand{font-size:24px}.mc-back{font-size:15px;padding-inline:12px}}
