@@ -30,7 +30,7 @@
 }
 @media(max-width:760px){
 #segmentos [role=tabpanel]{display:flex;flex-direction:column;gap:22px;align-items:stretch}
-#segmentos img{position:static;width:100%;height:clamp(130px,41vw,255px);object-position:50% 35%}
+#segmentos img{position:static;width:100%;height:auto;aspect-ratio:16/9}
 #segmentos [role=tablist]{gap:5px;margin-inline:-2vw;grid-template-columns:.8fr 1.18fr 1.1fr}
 #segmentos [role=tab]{font-size:clamp(13px,3.55vw,16px);border-radius:10px}
 #segmentos .schedule{font-size:16px;gap:12px;padding-inline:16px}
@@ -41,4 +41,6 @@
 #segmentos svg{width:24px;height:24px}
 }
 @media(prefers-reduced-motion:reduce){#segmentos [role=tab],#segmentos [role=tabpanel]{transition:none}}
-#segmentos #painel-varejo img{object-position:50% 12%}
+#segmentos #painel-industria img{object-position:28% center}
+#segmentos #painel-varejo img{object-position:46% center}
+@media(min-width:761px){#segmentos img{max-height:43vw;margin-block:auto}}
