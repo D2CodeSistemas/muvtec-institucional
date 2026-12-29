@@ -48,24 +48,47 @@
   }
   phone.addEventListener('input', validatePhone);
   form.addEventListener('focusin', () => track('inicio_formulario',form.dataset.agendar || 'geral'),{once:true});
-  form.addEventListener('submit', e => {
-    e.preventDefault();
+  const submit = form.querySelector('[type=submit]');
+  const status = document.getElementById('envio');
+  const links = document.getElementById('alternativas');
+  const original = submit.textContent;
+  const val = id => document.getElementById(id).value.trim();
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
     validatePhone();
-    if (!form.reportValidity()) return;
-    const val = id => document.getElementById(id).value.trim();
-    const topic = subject.selectedOptions[0].dataset.topic;
-    const message = [
-      'Olá, sou '+val('nome')+', da empresa '+val('empresa')+'.',
-      'E-mail: '+val('email'), 'Telefone/WhatsApp: '+val('telefone'),
-      scheduling && topic==='muvconecta' ? 'Gostaria de agendar uma apresentação do MuvConecta. Quais horários vocês têm disponíveis?' : 'Vim pelo site da MuvTec. Meu interesse é '+val('assunto')+'.',
-      val('rota') && 'Operação: '+val('rota')
-    ].filter(Boolean).join('\n');
-    if(e.submitter?.value==='email'){
-      track('abrir_email',topic);
-      location.assign('mailto:contato@muvtec.com.br?subject='+encodeURIComponent(scheduling?'Apresentação do MuvConecta':'Contato comercial | '+val('assunto'))+'&body='+encodeURIComponent(message));
-      return;
+    if (submit.disabled || !form.reportValidity()) return;
+    const topic = subject.selectedOptions[0].dataset.topic || 'outro';
+    const body = {
+      pagina:form.dataset.agendar ? 'muvconecta' : 'institucional',
+      nome:val('nome'), empresa:val('empresa'), email:val('email'),
+      telefone:val('telefone'), rota:val('rota'), website:val('website'),
+      assunto:topic, agendar:scheduling
+    };
+    submit.disabled = true;
+    submit.textContent = 'Enviando…';
+    status.textContent = '';
+    links.hidden = true;
+    const controller = new AbortController();
+    const timer = setTimeout(()=>controller.abort(),45000);
+    try {
+      const result = await fetch('https://muvtec-crm-previa-816840f.azurewebsites.net/contato',{
+        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),
+        signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'
+      });
+      if (![200,201].includes(result.status)) throw Error(String(result.status));
+      status.textContent = 'Solicitação registrada! A equipe da MuvTec entrará em contato. Se quiser conversar agora, use o WhatsApp.';
+      for(const child of form.children) if(child!==status && child!==links) child.hidden=true;
+      form.reset();
+      track('contato_registrado',topic);
+    } catch(error) {
+      status.textContent = error.message==='400' ? 'Confira os dados preenchidos, incluindo o DDD, e tente de novo.' :
+        'Não foi possível confirmar o envio. Seus dados continuam no formulário. Tente novamente em instantes ou fale com a equipe abaixo.';
+      submit.disabled = false;
+      submit.textContent = original;
+    } finally {
+      clearTimeout(timer);
+      links.hidden = false;
+      status.focus();
     }
-    track('abrir_whatsapp',topic);
-    location.assign(wa(message));
   });
 })();
