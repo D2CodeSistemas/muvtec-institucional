@@ -32,7 +32,9 @@
       const schedule = link.classList.contains('schedule');
       track(schedule?'agendamento':'formulario',link.dataset.topic);
       choose(link.dataset.topic, schedule);
-    } else if (link.protocol==='mailto:') track('email');
+    } else if (link.hostname==='wa.me') track('whatsapp_direto');
+    else if (link.protocol==='tel:') track('telefone');
+    else if (link.protocol==='mailto:') track('email');
   });
   if (!form) return;
   form.querySelectorAll('button[type=submit]').forEach(button => button.disabled = false);
