@@ -1,3 +1,7 @@
+if (document.body.id === 'inicio' && !document.body.classList.contains('product-page')) {
+  const target = new Map(Object.entries({sobre:'quem',pilares:'principios',desafios:'solucoes',servicos:'solucoes',tecnologia:'muvconecta',operacao:'solucoes',localizacao:'sede',diagnostico:'contato'})).get(location.hash.slice(1));
+  if (target) location.replace('#'+target);
+}
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('#links');
 function show(open) {

@@ -1,5 +1,5 @@
 (() => {
-  // Eventos locais de intenção, sem dados do formulário ou envio ao Google na prévia.
+  // Eventos locais de intenção, sem dados do formulário ou envio ao Google.
   function track(action, topic = 'geral') {
     window.dataLayer ||= [];
     window.dataLayer.push({event:'contato_muvtec',acao:action,solucao:topic});
