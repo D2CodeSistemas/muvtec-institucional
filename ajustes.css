@@ -1,10 +1,5 @@
 .logo{height:auto}
-.founders,.portraits,.bottom,.presentation{display:flex;align-items:center;gap:16px}
-.founders{margin-top:28px}
-.founders .signature{margin:0}
-.portraits{gap:0;flex:none}
-.portraits span,.portraits img{display:grid;place-items:center;width:clamp(52px,5vw,78px);aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--lime);font-weight:600}
-.portraits :nth-child(2){margin-left:-8px;background:var(--lime);color:var(--ink);border:2px solid #f0f4ea}
+.bottom,.presentation{display:flex;align-items:center;gap:16px}
 #quem .cols{align-items:start}
 #quem details[open] summary{color:var(--leaf)}
 #quem li{margin-bottom:8px}
@@ -27,7 +22,7 @@
 .notice h2{font-size:28px;margin-top:32px}
 .notice a{text-decoration:underline}
 @media(min-width:961px) and (max-width:1110px){nav{gap:14px;font-size:16px}nav .btn{padding-inline:12px;font-size:16px}.logo{width:180px}}
-@media(max-width:600px){.presentation .btn{width:100%;justify-content:space-between}.founders{flex-wrap:wrap}}
+@media(max-width:600px){.presentation .btn{width:100%;justify-content:space-between}}
 
 /* Entrada e navegação da página do produto */
 .product-link{display:inline-flex;align-items:center;gap:5px;padding:10px 0}
@@ -132,7 +127,5 @@ html:has(.mc-header){scroll-padding-top:70px}
 #pedido [hidden]{display:none}
 #pedido #ddd{display:block;margin-top:-10px;font-size:15px}
 .email-choice{display:block;margin:12px auto 0;text-decoration:underline;text-underline-offset:4px;padding:8px}
-.fundadora{display:flex;gap:20px;align-items:center}
-.fundadora img{width:28%;height:auto;aspect-ratio:1;border-radius:50%}
 @media(max-width:760px){.compare{grid-template-columns:1fr;gap:16px}.compare svg{height:86px}}
 @media(min-width:1151px) and (max-width:1330px){.mc-links{font-size:15px;gap:14px}.mc-brand{font-size:24px}.mc-back{font-size:15px;padding-inline:12px}}

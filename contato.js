@@ -32,13 +32,8 @@
       const schedule = link.classList.contains('schedule');
       track(schedule?'agendamento':'formulario',link.dataset.topic);
       choose(link.dataset.topic, schedule);
-    } else if (link.hostname === 'wa.me') track('whatsapp_direto');
-    else if (link.protocol==='tel:') track('telefone');
-    else if (link.protocol==='mailto:') track('email');
+    } else if (link.protocol==='mailto:') track('email');
   });
-  const wa = text => 'https://wa.me/5511997468782?text='+encodeURIComponent(text);
-  const shortcut = document.querySelector('.zap');
-  if (shortcut) shortcut.href = wa('Olá! Vim pelo site da MuvTec e gostaria de falar sobre pallets.');
   if (!form) return;
   form.querySelectorAll('button[type=submit]').forEach(button => button.disabled = false);
   const phone = document.getElementById('telefone');
@@ -76,7 +71,7 @@
         signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'
       });
       if (![200,201].includes(result.status)) throw Error(String(result.status));
-      status.textContent = 'Solicitação registrada! A equipe da MuvTec entrará em contato. Se quiser conversar agora, use o WhatsApp.';
+      status.textContent = 'Solicitação registrada! A equipe da MuvTec entrará em contato.';
       for(const child of form.children) if(child!==status && child!==links) child.hidden=true;
       form.reset();
       track('contato_registrado',topic);
